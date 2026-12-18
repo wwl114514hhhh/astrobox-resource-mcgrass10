@@ -1,0 +1,49 @@
+{
+  "item": {
+    "id": "mcgrass10",
+    "restype": "res_pack",
+    "name": "我的世界图标包",
+    "description": "给你的小米手环10换上一身「我的世界」皮肤！🎮\n\n38款桌面图标全部重新设计，取材Minecraft真实物品——金锭、钻石剑、末影珍珠、绿宝石、附魔书……每一款都不一样，告别千篇一律的系统图标。\n\n✅ 38款全不一样，款款精致\n✅ MC原版物品素材，像素级清晰\n✅ 标准格式，仅154KB，几秒装完不掉线\n✅ 一次付费，永久拥有\n\n【价格】只要1块钱，一杯奶茶都不到\n【交付】付款后自动下载 .crpack 文件\n【使用】用 AstroBox 导入 CRPack 即可\n【支持】小米手环10，导入遇到问题可留言\n\n（上方详情图有全部38款图标预览👇）",
+    "preview": [
+      "media/____-____aigc_label.webp",
+      "media/mmexport1797595781536.jpg",
+      "media/retouch_2026121821493571.webp"
+    ],
+    "icon": "media/retouch_2026121821493571.webp",
+    "cover": "media/retouch_2026121821502141.webp",
+    "author": [
+      {
+        "name": "QAZWSXEDCRFVTGB0",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "11.0.0",
+      "file_name": "downloads/小米手环我的世界图标.crpack",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.1",
+          "content": ""
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "11.0.0",
+      "file_name": "downloads/小米手环我的世界图标-xmb10nfc.crpack",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.1",
+          "content": ""
+        }
+      ]
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
